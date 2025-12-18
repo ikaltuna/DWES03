@@ -1,0 +1,11 @@
+id,name,email,phone,is_active,created_at,updated_at
+cl_00001,"Ana Pérez",ana@example.com,600111111,1,2025-12-18T05:44:13Z,2025-12-18T05:44:13Z
+cl_00002,"Luis Gómez",luis@example.com,600222222,1,2025-12-18T05:44:13Z,2025-12-18T05:44:13Z
+cl_00003,"Marta Ruiz",marta@example.com,600333333,1,2025-12-18T05:44:13Z,2025-12-18T05:44:13Z
+cl_00004,"Sergio Díaz",sergio@example.com,600444444,1,2025-12-18T05:44:13Z,2025-12-18T05:44:13Z
+cl_00005,"Laura Martín",laura@example.com,600555555,1,2025-12-18T05:44:13Z,2025-12-18T05:44:13Z
+cl_00006,"Carlos López",carlos@example.com,600666666,1,2025-12-18T05:44:13Z,2025-12-18T05:44:13Z
+cl_00007,maria,maria@bookly.com,600777777,0,2025-12-18T05:44:13Z,2025-12-18T18:22:01+00:00
+cl_00008,"Juan Pérez",juan.actualizado@bookly.com,600999999,0,2025-12-18T17:56:35+00:00,2025-12-18T18:03:33+00:00
+cl_00009,"Juan Pérez",juan@bookly.com,,,2025-12-18T18:12:49+00:00,2025-12-18T18:12:49+00:00
+cl_00010,"jose fernandez",jose@bookly.com,,,2025-12-18T18:21:08+00:00,2025-12-18T18:21:08+00:00
